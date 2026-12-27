@@ -19,6 +19,10 @@ jobs:
           python-version: "3.11"
       - name: Install dependencies
         run: pip install -r requirements.txt
+      - name: Fetch NBA last-5 stats cache
+        env:
+          BALLDONTLIE_API_KEY: ${{ secrets.BALLDONTLIE_API_KEY }}
+        run: python stats_fetcher.py
       - name: Run NBA EV pipeline
         env:
           THE_ODDS_API_KEY: ${{ secrets.THE_ODDS_API_KEY }}
@@ -27,5 +31,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/latest.json data/history.csv
-          git diff --cached --quiet || (git commit -m "chore: update nba odds snapshot" && git push)
+          git add data/latest.json data/history.csv data/nba_team_form.json
+          git diff --cached --quiet || (git commit -m "chore: update nba odds and form cache" && git push)
