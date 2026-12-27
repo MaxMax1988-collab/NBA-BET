@@ -1,83 +1,144 @@
 import json
+import math
 from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-st.set_page_config(page_title="NBA Auto EV", layout="wide")
-st.title("NBA Auto EV — Audyt rynków głównych")
+st.set_page_config(page_title="NBA Single-Book EV", layout="wide")
+st.title("NBA — 1 bukmacher + statystyki")
 
-DATA_PATH = Path("data/latest.json")
-if not DATA_PATH.exists():
-    st.warning("Brak pliku data/latest.json. Uruchom najpierw workflow w GitHub Actions.")
+CSV_FILES = sorted(Path(".").glob("*.csv"), reverse=True)
+HISTORY_CSV = Path("data/history.csv")
+FORM_JSON = Path("data/nba_team_form.json")
+
+sources = [str(p) for p in CSV_FILES]
+if HISTORY_CSV.exists() and str(HISTORY_CSV) not in sources:
+    sources.append(str(HISTORY_CSV))
+
+if not sources:
+    st.warning("Brak pliku CSV z kursami w repozytorium.")
     st.stop()
 
-raw = json.loads(DATA_PATH.read_text(encoding="utf-8"))
-rows = raw.get("rows") or raw.get("items") or raw.get("candidates") or (raw if isinstance(raw, list) else [])
-meta = raw.get("meta", {}) if isinstance(raw, dict) else {}
+src_path = Path(st.selectbox("Źródło kursów", sources, index=0))
+df = pd.read_csv(src_path)
 
-updated = meta.get("updated_at") or raw.get("updated_at") or "?"
-games_cnt = meta.get("games_count") or raw.get("games_count") or "?"
-remaining = meta.get("remaining_requests") or raw.get("remaining_requests") or "?"
+# Jeśli w CSV jest wiele snapshotów, weź najnowszy
+if "snapshot_utc" in df.columns:
+    latest_snap = df["snapshot_utc"].dropna().max()
+    df = df[df["snapshot_utc"] == latest_snap].copy()
 
-st.caption(
-    f"Aktualizacja (UTC): {updated} | Mecze: {games_cnt} | "
-    f"Kandydaci: {len(rows)} | Pozostałe kredyty API: {remaining}"
-)
+books = sorted(df["bookmaker"].dropna().unique().tolist()) if "bookmaker" in df.columns else []
+default_book_idx = books.index("pinnacle") if "pinnacle" in books else 0
+book = st.selectbox("Bukmacher referencyjny", books, index=default_book_idx) if books else None
 
-if not rows:
-    st.info("Plik data/latest.json istnieje, ale lista kandydatów jest pusta.")
+if book:
+    df = df[df["bookmaker"] == book].copy()
+
+# Wczytanie statystyk z ostatnich meczów (jeśli istnieją)
+form_teams = {}
+if FORM_JSON.exists():
+    try:
+        form_raw = json.loads(FORM_JSON.read_text(encoding="utf-8"))
+        form_teams = form_raw.get("teams", {}) if isinstance(form_raw, dict) else {}
+    except Exception:
+        form_teams = {}
+
+def parse_match_teams(match_str: str):
+    if not isinstance(match_str, str) or " @ " not in match_str:
+        return None, None
+    away, home = match_str.split(" @ ", 1)
+    return away.strip(), home.strip()
+
+def bayes_update(p_prior: float, delta: float, weight: float = 0.25) -> float:
+    p_prior = min(max(p_prior, 1e-4), 1 - 1e-4)
+    logit = math.log(p_prior / (1 - p_prior)) + weight * delta
+    return 1.0 / (1.0 + math.exp(-logit))
+
+rows = []
+for _, r in df.iterrows():
+    match_str = str(r.get("match", ""))
+    away, home = parse_match_teams(match_str)
+    market = str(r.get("market", ""))
+    selection = str(r.get("selection", ""))
+    point = pd.to_numeric(r.get("point"), errors="coerce")
+    odds = pd.to_numeric(r.get("odds"), errors="coerce")
+
+    if pd.isna(odds) or odds <= 1.0:
+        continue
+
+    p_imp = 1.0 / float(odds)
+    p_prior = pd.to_numeric(r.get("p_prior"), errors="coerce")
+    if pd.isna(p_prior):
+        p_prior = p_imp
+
+    stat_note = "brak statystyk"
+    delta = 0.0
+
+    if away in form_teams and home in form_teams:
+        f_away = form_teams[away]
+        f_home = form_teams[home]
+        stat_note = f"L{f_away.get('games_n','?')}/{f_home.get('games_n','?')}"
+
+        if market == "totals" and pd.notna(point):
+            exp_total = 0.5 * (
+                float(f_away.get("total_avg", point)) + float(f_home.get("total_avg", point))
+            )
+            diff = (exp_total - float(point)) / 10.0
+            delta = diff if selection.lower().startswith("over") else -diff
+        elif market == "spreads" and pd.notna(point):
+            home_net = float(f_home.get("net_rating_proxy", 0.0))
+            away_net = float(f_away.get("net_rating_proxy", 0.0))
+            # Linia w CSV jest zwykle od strony gospodarza lub wybranej ekipy
+            expected_margin = home_net - away_net
+            line_val = float(point) if selection == home else -float(point)
+            delta = (expected_margin + line_val) / 10.0
+
+    p_post = bayes_update(float(p_prior), delta)
+    ev = (p_post * float(odds)) - 1.0
+
+    rows.append({
+        "start": r.get("commence_time", ""),
+        "mecz": match_str,
+        "rynek": market,
+        "wybor": selection,
+        "linia": point,
+        "kurs": round(float(odds), 2),
+        "p_imp": round(p_imp, 3),
+        "p_post": round(p_post, 3),
+        "ev": round(ev, 4),
+        "statystyki": stat_note,
+    })
+
+out_df = pd.DataFrame(rows)
+if out_df.empty:
+    st.info("Brak wierszy dla wybranego bukmachera.")
     st.stop()
 
-df = pd.DataFrame(rows)
+c1, c2, c3 = st.columns(3)
+with c1:
+    strict = st.checkbox("Twardy filtr (1.40–2.00, P_post ≥ 0.70, EV > 0)", value=False)
+with c2:
+    one_per_match = st.checkbox("Tylko 1 najlepszy typ na mecz", value=True)
+with c3:
+    min_odds = st.number_input("Min. kurs", value=1.40, step=0.05)
 
-# Normalizacja typów liczbowych jeśli istnieją
-for col in ["odds", "p_imp", "p_post", "ev", "line", "point"]:
-    if col in df.columns:
-        df[col] = pd.to_numeric(df[col], errors="coerce")
-
-col1, col2, col3, col4 = st.columns(4)
-
-with col1:
-    markets = sorted(df["market"].dropna().unique().tolist()) if "market" in df.columns else []
-    sel_markets = st.multiselect("Rynek", markets, default=markets)
-
-with col2:
-    books = sorted(df["bookmaker"].dropna().unique().tolist()) if "bookmaker" in df.columns else []
-    sel_books = st.multiselect("Bukmacher (puste = wszyscy)", books, default=[])
-
-with col3:
-    verdicts = sorted(df["verdict"].dropna().unique().tolist()) if "verdict" in df.columns else []
-    sel_verdicts = st.multiselect("Werdykt (puste = wszystkie)", verdicts, default=[])
-
-with col4:
-    if "ev" in df.columns and df["ev"].notna().any():
-        min_ev_val = float(df["ev"].min())
-        max_ev_val = float(df["ev"].max())
-        default_ev = max(-1.0, min(min_ev_val, 0.0)) if min_ev_val > max_ev_val else -0.5
-        min_ev = st.slider(
-            "Minimalne EV",
-            min_value=round(min_ev_val - 0.05, 3),
-            max_value=round(max_ev_val + 0.05, 3),
-            value=round(min(max(default_ev, min_ev_val - 0.05), max_ev_val + 0.05), 3),
-        )
-    else:
-        min_ev = None
-
-filtered = df.copy()
-if "market" in filtered.columns and sel_markets:
-    filtered = filtered[filtered["market"].isin(sel_markets)]
-if "bookmaker" in filtered.columns and sel_books:
-    filtered = filtered[filtered["bookmaker"].isin(sel_books)]
-if "verdict" in filtered.columns and sel_verdicts:
-    filtered = filtered[filtered["verdict"].isin(sel_verdicts)]
-if min_ev is not None and "ev" in filtered.columns:
-    filtered = filtered[filtered["ev"].isna() | (filtered["ev"] >= min_ev)]
-
-if "ev" in filtered.columns:
-    filtered = filtered.sort_values("ev", ascending=False)
-
-st.subheader(f"Wyniki ({len(filtered)} / {len(df)})")
-if filtered.empty:
-    st.info("Filtry odcięły wszystkie wiersze — wyczyść wybrane pola powyżej.")
+view = out_df.copy()
+if strict:
+    view = view[
+        (view["kurs"] >= 1.40)
+        & (view["kurs"] <= 2.00)
+        & (view["p_post"] >= 0.70)
+        & (view["ev"] > 0)
+    ]
 else:
-    st.dataframe(filtered, use_container_width=True, hide_index=True)
+    view = view[view["kurs"] >= min_odds]
+
+view = view.sort_values("ev", ascending=False)
+if one_per_match and not view.empty:
+    view = view.drop_duplicates(subset=["mecz"], keep="first")
+
+if not form_teams:
+    st.caption("Uwaga: brak pliku data/nba_team_form.json — p_post liczone tylko z kursu/prioru (bez danych z ostatnich meczów).")
+
+st.subheader(f"Propozycje ({len(view)})")
+st.dataframe(view.reset_index(drop=True), use_container_width=True)
