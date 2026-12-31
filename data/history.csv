@@ -5799,3 +5799,396 @@ snapshot_utc,event_id,commence_time,match,bookmaker,market,selection,point,odds,
 2026-12-31T03:49:33.733210+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,mybookieag,spreads,Oklahoma City Thunder,-2.5,1.91,0.5236,0.4948,0.4951,-0.0544,PAS_EV
 2026-12-31T03:49:33.733210+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,mybookieag,totals,Over,229.5,1.91,0.5236,0.5015,0.5014,-0.0424,PAS_EV
 2026-12-31T03:49:33.733210+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,mybookieag,totals,Under,229.5,1.91,0.5236,0.4985,0.4986,-0.0476,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,sport888,spreads,Indiana Pacers,33.5,1.73,0.578,0.5362,0.5344,-0.0755,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,sport888,spreads,Orlando Magic,-33.5,2.0,0.5,0.4638,0.4656,-0.0688,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,sport888,totals,Over,240.5,2.0,0.5,0.4648,0.4665,-0.067,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,sport888,totals,Under,240.5,1.73,0.578,0.5352,0.5335,-0.0771,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,williamhill,spreads,Indiana Pacers,32.5,1.8,0.5556,0.5107,0.5102,-0.0816,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,williamhill,spreads,Orlando Magic,-32.5,1.91,0.5236,0.4893,0.4898,-0.0645,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,williamhill,totals,Over,240.5,2.0,0.5,0.4648,0.4665,-0.067,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,williamhill,totals,Under,240.5,1.73,0.578,0.5352,0.5335,-0.0771,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,mybookieag,spreads,Indiana Pacers,32.5,1.85,0.5405,0.5107,0.5102,-0.0561,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,mybookieag,spreads,Orlando Magic,-32.5,1.9,0.5263,0.4893,0.4898,-0.0694,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,mybookieag,totals,Over,240.5,2.0,0.5,0.4648,0.4665,-0.067,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,mybookieag,totals,Under,240.5,1.75,0.5714,0.5352,0.5335,-0.0664,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,coolbet,spreads,Orlando Magic,-31.5,1.7,0.5882,0.5467,0.5443,-0.0746,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,gtbets,spreads,Indiana Pacers,29.5,1.78,0.5618,0.5303,0.5288,-0.0587,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,gtbets,totals,Over,239.5,1.75,0.5714,0.5395,0.5375,-0.0594,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,unibet_se,spreads,Orlando Magic,-27.5,1.6,0.625,0.5822,0.5782,-0.0749,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,pmu_fr,totals,Over,245.5,1.78,0.5618,0.4826,0.4834,-0.1395,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,pmu_fr,totals,Under,245.5,1.66,0.6024,0.5174,0.5166,-0.1425,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,unibet_nl,spreads,Orlando Magic,-27.5,1.6,0.625,0.5822,0.5782,-0.0749,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,unibet_nl,totals,Over,245.5,1.93,0.5181,0.4826,0.4834,-0.067,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,unibet_nl,totals,Under,245.5,1.8,0.5556,0.5174,0.5166,-0.0702,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,tipico_de,spreads,Indiana Pacers,26.5,1.95,0.5128,0.473,0.4743,-0.0751,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,tipico_de,spreads,Orlando Magic,-26.5,1.75,0.5714,0.527,0.5257,-0.0801,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,tipico_de,totals,Over,241.5,2.0,0.5,0.4595,0.4615,-0.077,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,tipico_de,totals,Under,241.5,1.7,0.5882,0.5405,0.5385,-0.0845,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,marathonbet,spreads,Indiana Pacers,30.5,1.85,0.5405,0.5053,0.5051,-0.0656,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,marathonbet,spreads,Orlando Magic,-30.5,1.89,0.5291,0.4947,0.4949,-0.0646,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,pinnacle,spreads,Indiana Pacers,28.0,1.86,0.5376,0.5027,0.5025,-0.0653,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,pinnacle,spreads,Orlando Magic,-28.0,1.88,0.5319,0.4973,0.4975,-0.0648,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,pinnacle,totals,Over,233.5,1.9,0.5263,0.4906,0.4911,-0.0669,PAS_EV
+2026-12-31T22:28:10.996132+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:00Z,Orlando Magic @ Indiana Pacers,pinnacle,totals,Under,233.5,1.83,0.5464,0.5094,0.5089,-0.0687,PAS_EV
+2026-12-31T22:28:10.996132+00:00,1cb16ad5e5d0dd34d9655220b5be52a7,2026-12-31T20:11:00Z,Milwaukee Bucks @ Atlanta Hawks,pmu_fr,totals,Over,239.5,1.74,0.5747,0.4937,0.494,-0.1404,PAS_EV
+2026-12-31T22:28:10.996132+00:00,1cb16ad5e5d0dd34d9655220b5be52a7,2026-12-31T20:11:00Z,Milwaukee Bucks @ Atlanta Hawks,pmu_fr,totals,Under,239.5,1.7,0.5882,0.5063,0.506,-0.1399,PAS_EV
+2026-12-31T22:28:10.996132+00:00,1cb16ad5e5d0dd34d9655220b5be52a7,2026-12-31T20:11:00Z,Milwaukee Bucks @ Atlanta Hawks,unibet_nl,spreads,Atlanta Hawks,-19.5,1.89,0.5291,0.4876,0.4882,-0.0773,PAS_EV
+2026-12-31T22:28:10.996132+00:00,1cb16ad5e5d0dd34d9655220b5be52a7,2026-12-31T20:11:00Z,Milwaukee Bucks @ Atlanta Hawks,unibet_nl,spreads,Milwaukee Bucks,19.5,1.83,0.5464,0.5124,0.5118,-0.0634,PAS_EV
+2026-12-31T22:28:10.996132+00:00,1cb16ad5e5d0dd34d9655220b5be52a7,2026-12-31T20:11:00Z,Milwaukee Bucks @ Atlanta Hawks,unibet_nl,totals,Over,239.5,1.88,0.5319,0.4937,0.494,-0.0712,PAS_EV
+2026-12-31T22:28:10.996132+00:00,1cb16ad5e5d0dd34d9655220b5be52a7,2026-12-31T20:11:00Z,Milwaukee Bucks @ Atlanta Hawks,unibet_nl,totals,Under,239.5,1.83,0.5464,0.5063,0.506,-0.0741,PAS_EV
+2026-12-31T22:28:10.996132+00:00,1cb16ad5e5d0dd34d9655220b5be52a7,2026-12-31T20:11:00Z,Milwaukee Bucks @ Atlanta Hawks,unibet_se,spreads,Atlanta Hawks,-19.5,1.89,0.5291,0.4876,0.4882,-0.0773,PAS_EV
+2026-12-31T22:28:10.996132+00:00,1cb16ad5e5d0dd34d9655220b5be52a7,2026-12-31T20:11:00Z,Milwaukee Bucks @ Atlanta Hawks,unibet_se,spreads,Milwaukee Bucks,19.5,1.83,0.5464,0.5124,0.5118,-0.0634,PAS_EV
+2026-12-31T22:28:10.996132+00:00,1cb16ad5e5d0dd34d9655220b5be52a7,2026-12-31T20:11:00Z,Milwaukee Bucks @ Atlanta Hawks,gtbets,spreads,Atlanta Hawks,-19.5,1.97,0.5076,0.4876,0.4882,-0.0383,PAS_EV
+2026-12-31T22:28:10.996132+00:00,1cb16ad5e5d0dd34d9655220b5be52a7,2026-12-31T20:11:00Z,Milwaukee Bucks @ Atlanta Hawks,gtbets,spreads,Milwaukee Bucks,19.5,1.81,0.5525,0.5124,0.5118,-0.0736,PAS_EV
+2026-12-31T22:28:10.996132+00:00,1cb16ad5e5d0dd34d9655220b5be52a7,2026-12-31T20:11:00Z,Milwaukee Bucks @ Atlanta Hawks,marathonbet,spreads,Atlanta Hawks,-17.5,1.88,0.5319,0.4784,0.4795,-0.0986,PAS_EV
+2026-12-31T22:28:10.996132+00:00,1cb16ad5e5d0dd34d9655220b5be52a7,2026-12-31T20:11:00Z,Milwaukee Bucks @ Atlanta Hawks,marathonbet,spreads,Milwaukee Bucks,17.5,1.86,0.5376,0.5216,0.5205,-0.0318,PAS_EV
+2026-12-31T22:28:10.996132+00:00,1cb16ad5e5d0dd34d9655220b5be52a7,2026-12-31T20:11:00Z,Milwaukee Bucks @ Atlanta Hawks,tipico_de,spreads,Atlanta Hawks,-17.5,2.0,0.5,0.4784,0.4795,-0.0411,PAS_EV
+2026-12-31T22:28:10.996132+00:00,1cb16ad5e5d0dd34d9655220b5be52a7,2026-12-31T20:11:00Z,Milwaukee Bucks @ Atlanta Hawks,tipico_de,spreads,Milwaukee Bucks,17.5,1.7,0.5882,0.5216,0.5205,-0.1151,PAS_EV
+2026-12-31T22:28:10.996132+00:00,1cb16ad5e5d0dd34d9655220b5be52a7,2026-12-31T20:11:00Z,Milwaukee Bucks @ Atlanta Hawks,tipico_de,totals,Over,238.5,2.0,0.5,0.4595,0.4615,-0.077,PAS_EV
+2026-12-31T22:28:10.996132+00:00,1cb16ad5e5d0dd34d9655220b5be52a7,2026-12-31T20:11:00Z,Milwaukee Bucks @ Atlanta Hawks,tipico_de,totals,Under,238.5,1.7,0.5882,0.5405,0.5385,-0.0845,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,sport888,spreads,Cleveland Cavaliers,-12.5,2.0,0.5,0.4859,0.4866,-0.0267,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,sport888,spreads,Los Angeles Clippers,12.5,1.73,0.578,0.5141,0.5134,-0.1119,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,sport888,totals,Over,255.5,2.0,0.5,0.4638,0.4656,-0.0688,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,sport888,totals,Under,255.5,1.73,0.578,0.5362,0.5344,-0.0755,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,williamhill,spreads,Cleveland Cavaliers,-12.5,2.0,0.5,0.4859,0.4866,-0.0267,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,williamhill,spreads,Los Angeles Clippers,12.5,1.73,0.578,0.5141,0.5134,-0.1119,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,williamhill,totals,Over,255.5,2.0,0.5,0.4638,0.4656,-0.0688,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,williamhill,totals,Under,255.5,1.73,0.578,0.5362,0.5344,-0.0755,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,unibet_nl,spreads,Cleveland Cavaliers,-13.5,1.6,0.625,0.5822,0.5782,-0.0749,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,unibet_nl,totals,Under,258.5,1.55,0.6452,0.4902,0.4907,-0.2394,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,unibet_se,spreads,Cleveland Cavaliers,-13.5,1.6,0.625,0.5822,0.5782,-0.0749,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,pmu_fr,totals,Over,258.5,1.43,0.6993,0.5098,0.5093,-0.2717,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,mybookieag,spreads,Cleveland Cavaliers,-15.5,1.9,0.5263,0.4932,0.4936,-0.0622,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,mybookieag,spreads,Los Angeles Clippers,15.5,1.8,0.5556,0.5068,0.5064,-0.0884,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,mybookieag,totals,Over,256.5,1.9,0.5263,0.4933,0.4937,-0.062,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,mybookieag,totals,Under,256.5,1.85,0.5405,0.5067,0.5063,-0.0633,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,matchbook,spreads,Cleveland Cavaliers,-12.5,1.79,0.5587,0.4859,0.4866,-0.1289,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,gtbets,spreads,Cleveland Cavaliers,-15.5,1.88,0.5319,0.4932,0.4936,-0.0721,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,gtbets,spreads,Los Angeles Clippers,15.5,1.88,0.5319,0.5068,0.5064,-0.0479,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,gtbets,totals,Over,258.5,1.78,0.5618,0.5098,0.5093,-0.0935,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,marathonbet,spreads,Cleveland Cavaliers,-14.5,1.75,0.5714,0.5147,0.5139,-0.1006,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,tipico_de,spreads,Cleveland Cavaliers,-14.5,1.95,0.5128,0.5147,0.5139,0.0022,REZERWA
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,tipico_de,spreads,Los Angeles Clippers,14.5,1.75,0.5714,0.4853,0.4861,-0.1494,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,tipico_de,totals,Over,257.5,1.85,0.5405,0.4932,0.4935,-0.087,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,tipico_de,totals,Under,257.5,1.8,0.5556,0.5068,0.5065,-0.0883,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,pinnacle,spreads,Cleveland Cavaliers,-14.5,1.82,0.5495,0.5147,0.5139,-0.0646,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,pinnacle,spreads,Los Angeles Clippers,14.5,1.93,0.5181,0.4853,0.4861,-0.0619,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,pinnacle,totals,Over,257.0,1.84,0.5435,0.5067,0.5064,-0.0683,PAS_EV
+2026-12-31T22:28:10.996132+00:00,66abf40b523ff6a4121e1f6b3576635e,2026-12-31T20:12:00Z,Los Angeles Clippers @ Cleveland Cavaliers,pinnacle,totals,Under,257.0,1.89,0.5291,0.4933,0.4936,-0.067,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,sport888,spreads,Denver Nuggets,-2.5,1.91,0.5236,0.4888,0.4893,-0.0654,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,sport888,spreads,Minnesota Timberwolves,2.5,1.8,0.5556,0.5112,0.5107,-0.0808,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,sport888,totals,Over,224.5,1.85,0.5405,0.5011,0.5011,-0.073,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,sport888,totals,Under,224.5,1.85,0.5405,0.4989,0.4989,-0.077,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,mybookieag,spreads,Denver Nuggets,-2.5,1.95,0.5128,0.4888,0.4893,-0.0458,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,mybookieag,spreads,Minnesota Timberwolves,2.5,1.85,0.5405,0.5112,0.5107,-0.0552,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,mybookieag,totals,Over,224.5,1.9,0.5263,0.5011,0.5011,-0.0479,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,mybookieag,totals,Under,224.5,1.9,0.5263,0.4989,0.4989,-0.0521,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,williamhill,spreads,Denver Nuggets,-2.5,1.91,0.5236,0.4888,0.4893,-0.0654,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,williamhill,spreads,Minnesota Timberwolves,2.5,1.8,0.5556,0.5112,0.5107,-0.0808,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,williamhill,totals,Over,224.5,1.85,0.5405,0.5011,0.5011,-0.073,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,williamhill,totals,Under,224.5,1.85,0.5405,0.4989,0.4989,-0.077,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,coolbet,spreads,Denver Nuggets,-2.5,1.95,0.5128,0.4888,0.4893,-0.0458,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,coolbet,spreads,Minnesota Timberwolves,2.5,1.85,0.5405,0.5112,0.5107,-0.0552,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,coolbet,totals,Over,224.5,1.9,0.5263,0.5011,0.5011,-0.0479,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,coolbet,totals,Under,224.5,1.9,0.5263,0.4989,0.4989,-0.0521,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,matchbook,spreads,Denver Nuggets,-1.5,1.86,0.5376,0.5076,0.5072,-0.0566,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,matchbook,spreads,Minnesota Timberwolves,1.5,1.81,0.5525,0.4924,0.4928,-0.108,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,matchbook,totals,Under,228.5,1.45,0.6897,0.6214,0.6156,-0.1074,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,gtbets,spreads,Denver Nuggets,-2.5,1.93,0.5181,0.4888,0.4893,-0.0556,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,gtbets,spreads,Minnesota Timberwolves,2.5,1.85,0.5405,0.5112,0.5107,-0.0552,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,gtbets,totals,Over,224.5,1.88,0.5319,0.5011,0.5011,-0.058,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,gtbets,totals,Under,224.5,1.88,0.5319,0.4989,0.4989,-0.062,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,unibet_se,spreads,Denver Nuggets,-1.5,1.81,0.5525,0.5076,0.5072,-0.082,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,unibet_se,spreads,Minnesota Timberwolves,1.5,1.92,0.5208,0.4924,0.4928,-0.0538,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,unibet_nl,spreads,Denver Nuggets,-1.5,1.81,0.5525,0.5076,0.5072,-0.082,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,unibet_nl,spreads,Minnesota Timberwolves,1.5,1.92,0.5208,0.4924,0.4928,-0.0538,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,unibet_nl,totals,Over,223.5,1.92,0.5208,0.5077,0.5073,-0.0259,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,unibet_nl,totals,Under,223.5,1.81,0.5525,0.4923,0.4927,-0.1083,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,pmu_fr,totals,Over,223.5,1.77,0.565,0.5077,0.5073,-0.102,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,pmu_fr,totals,Under,223.5,1.67,0.5988,0.4923,0.4927,-0.1773,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,tipico_de,spreads,Denver Nuggets,-2.5,1.85,0.5405,0.4888,0.4893,-0.0948,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,tipico_de,spreads,Minnesota Timberwolves,2.5,1.8,0.5556,0.5112,0.5107,-0.0808,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,tipico_de,totals,Over,224.5,1.8,0.5556,0.5011,0.5011,-0.098,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,tipico_de,totals,Under,224.5,1.85,0.5405,0.4989,0.4989,-0.077,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,marathonbet,spreads,Denver Nuggets,-2.5,1.89,0.5291,0.4888,0.4893,-0.0752,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,marathonbet,spreads,Minnesota Timberwolves,2.5,1.85,0.5405,0.5112,0.5107,-0.0552,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,marathonbet,totals,Over,223.5,1.86,0.5376,0.5077,0.5073,-0.0563,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,marathonbet,totals,Under,223.5,1.89,0.5291,0.4923,0.4927,-0.0689,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,pinnacle,spreads,Denver Nuggets,-2.0,1.93,0.5181,0.5026,0.5024,-0.0303,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,pinnacle,spreads,Minnesota Timberwolves,2.0,1.95,0.5128,0.4974,0.4976,-0.0298,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,pinnacle,totals,Over,223.5,1.91,0.5236,0.5077,0.5073,-0.031,PAS_EV
+2026-12-31T22:28:10.996132+00:00,ca33b55d99e905c3ed048ef900ce25c4,2026-12-31T21:08:00Z,Denver Nuggets @ Minnesota Timberwolves,pinnacle,totals,Under,223.5,1.97,0.5076,0.4923,0.4927,-0.0295,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,onexbet,spreads,Brooklyn Nets,-5.5,1.97,0.5076,0.4952,0.4955,-0.0239,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,onexbet,spreads,Sacramento Kings,5.5,1.9,0.5263,0.5048,0.5045,-0.0414,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,onexbet,totals,Over,224.5,1.92,0.5208,0.5116,0.511,-0.0188,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,onexbet,totals,Under,224.5,1.95,0.5128,0.4884,0.489,-0.0465,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,codere_it,totals,Over,224.5,1.83,0.5464,0.5116,0.511,-0.0648,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,codere_it,totals,Under,224.5,1.91,0.5236,0.4884,0.489,-0.0661,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,sport888,spreads,Brooklyn Nets,-5.5,1.91,0.5236,0.4952,0.4955,-0.0537,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,sport888,spreads,Sacramento Kings,5.5,1.91,0.5236,0.5048,0.5045,-0.0363,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,sport888,totals,Over,224.5,1.8,0.5556,0.5116,0.511,-0.0801,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,sport888,totals,Under,224.5,1.95,0.5128,0.4884,0.489,-0.0465,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,williamhill,spreads,Brooklyn Nets,-5.5,1.91,0.5236,0.4952,0.4955,-0.0537,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,williamhill,spreads,Sacramento Kings,5.5,1.91,0.5236,0.5048,0.5045,-0.0363,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,williamhill,totals,Over,224.5,1.8,0.5556,0.5116,0.511,-0.0801,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,williamhill,totals,Under,224.5,1.95,0.5128,0.4884,0.489,-0.0465,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,coolbet,spreads,Brooklyn Nets,-5.0,1.91,0.5236,0.5077,0.5073,-0.031,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,coolbet,spreads,Sacramento Kings,5.0,1.93,0.5181,0.4923,0.4927,-0.0492,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,coolbet,totals,Over,224.5,1.93,0.5181,0.5116,0.511,-0.0137,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,coolbet,totals,Under,224.5,1.91,0.5236,0.4884,0.489,-0.0661,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,nordicbet,spreads,Brooklyn Nets,-5.5,1.9,0.5263,0.4952,0.4955,-0.0586,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,nordicbet,spreads,Sacramento Kings,5.5,1.86,0.5376,0.5048,0.5045,-0.0616,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,nordicbet,totals,Over,225.5,1.9,0.5263,0.4947,0.4949,-0.0596,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,nordicbet,totals,Under,225.5,1.86,0.5376,0.5053,0.5051,-0.0606,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,matchbook,spreads,Brooklyn Nets,-5.0,1.95,0.5128,0.5077,0.5073,-0.0107,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,matchbook,totals,Over,224.5,1.93,0.5181,0.5116,0.511,-0.0137,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,matchbook,totals,Under,224.5,2.0,0.5,0.4884,0.489,-0.0221,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,leovegas_se,spreads,Brooklyn Nets,-5.5,1.9,0.5263,0.4952,0.4955,-0.0586,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,leovegas_se,spreads,Sacramento Kings,5.5,1.83,0.5464,0.5048,0.5045,-0.0767,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,leovegas_se,totals,Over,224.5,1.83,0.5464,0.5116,0.511,-0.0648,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,leovegas_se,totals,Under,224.5,1.91,0.5236,0.4884,0.489,-0.0661,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,betonlineag,spreads,Brooklyn Nets,-5.0,1.86,0.5376,0.5077,0.5073,-0.0563,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,betonlineag,spreads,Sacramento Kings,5.0,1.96,0.5102,0.4923,0.4927,-0.0344,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,betonlineag,totals,Over,224.5,1.91,0.5236,0.5116,0.511,-0.0239,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,betonlineag,totals,Under,224.5,1.91,0.5236,0.4884,0.489,-0.0661,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,gtbets,spreads,Brooklyn Nets,-5.0,1.88,0.5319,0.5077,0.5073,-0.0462,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,gtbets,spreads,Sacramento Kings,5.0,1.96,0.5102,0.4923,0.4927,-0.0344,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,gtbets,totals,Over,224.5,1.92,0.5208,0.5116,0.511,-0.0188,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,gtbets,totals,Under,224.5,1.92,0.5208,0.4884,0.489,-0.0612,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,marathonbet,spreads,Brooklyn Nets,-5.5,1.92,0.5208,0.4952,0.4955,-0.0487,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,marathonbet,spreads,Sacramento Kings,5.5,1.84,0.5435,0.5048,0.5045,-0.0716,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,marathonbet,totals,Over,224.5,1.9,0.5263,0.5116,0.511,-0.029,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,marathonbet,totals,Under,224.5,1.87,0.5348,0.4884,0.489,-0.0857,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,betanysports,spreads,Brooklyn Nets,-5.0,1.91,0.5236,0.5077,0.5073,-0.031,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,betanysports,spreads,Sacramento Kings,5.0,1.91,0.5236,0.4923,0.4927,-0.059,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,betanysports,totals,Over,224.5,1.91,0.5236,0.5116,0.511,-0.0239,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,betanysports,totals,Under,224.5,1.91,0.5236,0.4884,0.489,-0.0661,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,unibet_se,spreads,Brooklyn Nets,-5.5,1.93,0.5181,0.4952,0.4955,-0.0438,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,unibet_se,spreads,Sacramento Kings,5.5,1.88,0.5319,0.5048,0.5045,-0.0515,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,unibet_nl,spreads,Brooklyn Nets,-5.5,1.93,0.5181,0.4952,0.4955,-0.0438,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,unibet_nl,spreads,Sacramento Kings,5.5,1.88,0.5319,0.5048,0.5045,-0.0515,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,unibet_nl,totals,Over,224.5,1.92,0.5208,0.5116,0.511,-0.0188,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,unibet_nl,totals,Under,224.5,1.88,0.5319,0.4884,0.489,-0.0808,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,pmu_fr,totals,Over,224.5,1.73,0.578,0.5116,0.511,-0.1159,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,pmu_fr,totals,Under,224.5,1.71,0.5848,0.4884,0.489,-0.1639,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,mybookieag,spreads,Brooklyn Nets,-5.5,1.91,0.5236,0.4952,0.4955,-0.0537,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,mybookieag,spreads,Sacramento Kings,5.5,1.91,0.5236,0.5048,0.5045,-0.0363,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,mybookieag,totals,Over,225.0,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,mybookieag,totals,Under,225.0,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,everygame,spreads,Brooklyn Nets,-5.5,1.95,0.5128,0.4952,0.4955,-0.0339,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,everygame,spreads,Sacramento Kings,5.5,1.87,0.5348,0.5048,0.5045,-0.0565,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,everygame,totals,Over,224.5,1.91,0.5236,0.5116,0.511,-0.0239,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,everygame,totals,Under,224.5,1.91,0.5236,0.4884,0.489,-0.0661,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,tipico_de,spreads,Brooklyn Nets,-5.5,1.83,0.5464,0.4952,0.4955,-0.0933,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,tipico_de,spreads,Sacramento Kings,5.5,1.87,0.5348,0.5048,0.5045,-0.0565,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,tipico_de,totals,Over,224.5,1.83,0.5464,0.5116,0.511,-0.0648,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,tipico_de,totals,Under,224.5,1.87,0.5348,0.4884,0.489,-0.0857,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,pinnacle,spreads,Brooklyn Nets,-5.0,1.91,0.5236,0.5077,0.5073,-0.031,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,pinnacle,spreads,Sacramento Kings,5.0,1.97,0.5076,0.4923,0.4927,-0.0295,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,pinnacle,totals,Over,224.5,1.89,0.5291,0.5116,0.511,-0.0341,PAS_EV
+2026-12-31T22:28:10.996132+00:00,b7ccf8b2dade04b0ca055b43a1591b9b,2026-12-31T23:10:00Z,Brooklyn Nets @ Sacramento Kings,pinnacle,totals,Under,224.5,1.98,0.5051,0.4884,0.489,-0.0319,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,sport888,spreads,Los Angeles Lakers,-11.5,1.91,0.5236,0.4955,0.4957,-0.0532,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,sport888,spreads,New Orleans Pelicans,11.5,1.91,0.5236,0.5045,0.5043,-0.0368,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,sport888,totals,Over,225.5,1.91,0.5236,0.509,0.5086,-0.0286,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,sport888,totals,Under,225.5,1.91,0.5236,0.491,0.4914,-0.0614,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,codere_it,totals,Over,225.5,1.86,0.5376,0.509,0.5086,-0.054,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,codere_it,totals,Under,225.5,1.88,0.5319,0.491,0.4914,-0.0762,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,williamhill,spreads,Los Angeles Lakers,-11.5,1.91,0.5236,0.4955,0.4957,-0.0532,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,williamhill,spreads,New Orleans Pelicans,11.5,1.91,0.5236,0.5045,0.5043,-0.0368,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,williamhill,totals,Over,225.5,1.91,0.5236,0.509,0.5086,-0.0286,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,williamhill,totals,Under,225.5,1.91,0.5236,0.491,0.4914,-0.0614,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,coolbet,spreads,Los Angeles Lakers,-11.0,1.91,0.5236,0.5003,0.5003,-0.0444,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,coolbet,spreads,New Orleans Pelicans,11.0,1.93,0.5181,0.4997,0.4997,-0.0356,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,coolbet,totals,Over,225.5,1.91,0.5236,0.509,0.5086,-0.0286,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,coolbet,totals,Under,225.5,1.93,0.5181,0.491,0.4914,-0.0516,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,marathonbet,spreads,Los Angeles Lakers,-10.5,1.84,0.5435,0.5167,0.5159,-0.0508,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,marathonbet,spreads,New Orleans Pelicans,10.5,1.92,0.5208,0.4833,0.4841,-0.0705,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,marathonbet,totals,Over,225.5,1.88,0.5319,0.509,0.5086,-0.0438,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,marathonbet,totals,Under,225.5,1.89,0.5291,0.491,0.4914,-0.0712,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,gtbets,spreads,Los Angeles Lakers,-10.5,1.88,0.5319,0.5167,0.5159,-0.0302,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,gtbets,spreads,New Orleans Pelicans,10.5,1.96,0.5102,0.4833,0.4841,-0.0511,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,gtbets,totals,Over,225.5,1.92,0.5208,0.509,0.5086,-0.0235,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,gtbets,totals,Under,225.5,1.92,0.5208,0.491,0.4914,-0.0565,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,onexbet,spreads,Los Angeles Lakers,-11.5,1.96,0.5102,0.4955,0.4957,-0.0284,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,onexbet,spreads,New Orleans Pelicans,11.5,1.9,0.5263,0.5045,0.5043,-0.0419,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,onexbet,totals,Over,225.5,1.92,0.5208,0.509,0.5086,-0.0235,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,onexbet,totals,Under,225.5,1.95,0.5128,0.491,0.4914,-0.0418,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,unibet_nl,spreads,Los Angeles Lakers,-10.5,1.87,0.5348,0.5167,0.5159,-0.0353,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,unibet_nl,spreads,New Orleans Pelicans,10.5,1.93,0.5181,0.4833,0.4841,-0.0656,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,unibet_nl,totals,Over,226.5,1.93,0.5181,0.492,0.4924,-0.0496,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,unibet_nl,totals,Under,226.5,1.88,0.5319,0.508,0.5076,-0.0458,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,pmu_fr,totals,Over,226.5,1.74,0.5747,0.492,0.4924,-0.1432,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,pmu_fr,totals,Under,226.5,1.7,0.5882,0.508,0.5076,-0.1371,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,unibet_se,spreads,Los Angeles Lakers,-10.5,1.87,0.5348,0.5167,0.5159,-0.0353,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,unibet_se,spreads,New Orleans Pelicans,10.5,1.93,0.5181,0.4833,0.4841,-0.0656,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,matchbook,spreads,Los Angeles Lakers,-11.0,1.95,0.5128,0.5003,0.5003,-0.0244,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,matchbook,spreads,New Orleans Pelicans,11.0,1.94,0.5155,0.4997,0.4997,-0.0306,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,matchbook,totals,Over,226.5,2.0,0.5,0.492,0.4924,-0.0151,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,matchbook,totals,Under,226.5,1.91,0.5236,0.508,0.5076,-0.0306,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,nordicbet,spreads,Los Angeles Lakers,-10.5,1.83,0.5464,0.5167,0.5159,-0.0559,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,nordicbet,spreads,New Orleans Pelicans,10.5,1.93,0.5181,0.4833,0.4841,-0.0656,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,nordicbet,totals,Over,225.5,1.88,0.5319,0.509,0.5086,-0.0438,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,nordicbet,totals,Under,225.5,1.88,0.5319,0.491,0.4914,-0.0762,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,betonlineag,spreads,Los Angeles Lakers,-11.0,1.91,0.5236,0.5003,0.5003,-0.0444,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,betonlineag,spreads,New Orleans Pelicans,11.0,1.91,0.5236,0.4997,0.4997,-0.0456,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,betonlineag,totals,Over,225.5,1.91,0.5236,0.509,0.5086,-0.0286,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,betonlineag,totals,Under,225.5,1.91,0.5236,0.491,0.4914,-0.0614,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,leovegas_se,spreads,Los Angeles Lakers,-11.5,1.9,0.5263,0.4955,0.4957,-0.0581,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,leovegas_se,spreads,New Orleans Pelicans,11.5,1.83,0.5464,0.5045,0.5043,-0.0772,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,leovegas_se,totals,Over,225.5,1.85,0.5405,0.509,0.5086,-0.0591,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,leovegas_se,totals,Under,225.5,1.9,0.5263,0.491,0.4914,-0.0663,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,pinnacle,spreads,Los Angeles Lakers,-10.5,1.88,0.5319,0.5167,0.5159,-0.0302,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,pinnacle,totals,Over,225.5,1.9,0.5263,0.509,0.5086,-0.0337,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,pinnacle,totals,Under,225.5,1.97,0.5076,0.491,0.4914,-0.0319,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,betanysports,spreads,Los Angeles Lakers,-10.5,1.91,0.5236,0.5167,0.5159,-0.0147,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,betanysports,spreads,New Orleans Pelicans,10.5,1.91,0.5236,0.4833,0.4841,-0.0753,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,betanysports,totals,Over,225.5,1.91,0.5236,0.509,0.5086,-0.0286,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,betanysports,totals,Under,225.5,1.91,0.5236,0.491,0.4914,-0.0614,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,mybookieag,spreads,Los Angeles Lakers,-11.0,1.91,0.5236,0.5003,0.5003,-0.0444,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,mybookieag,spreads,New Orleans Pelicans,11.0,1.91,0.5236,0.4997,0.4997,-0.0456,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,mybookieag,totals,Over,225.5,1.91,0.5236,0.509,0.5086,-0.0286,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,mybookieag,totals,Under,225.5,1.91,0.5236,0.491,0.4914,-0.0614,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,everygame,spreads,Los Angeles Lakers,-10.5,1.91,0.5236,0.5167,0.5159,-0.0147,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,everygame,spreads,New Orleans Pelicans,10.5,1.91,0.5236,0.4833,0.4841,-0.0753,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,everygame,totals,Over,225.5,1.91,0.5236,0.509,0.5086,-0.0286,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,everygame,totals,Under,225.5,1.91,0.5236,0.491,0.4914,-0.0614,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,tipico_de,spreads,Los Angeles Lakers,-11.5,1.87,0.5348,0.4955,0.4957,-0.073,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,tipico_de,spreads,New Orleans Pelicans,11.5,1.83,0.5464,0.5045,0.5043,-0.0772,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,tipico_de,totals,Over,225.5,1.85,0.5405,0.509,0.5086,-0.0591,PAS_EV
+2026-12-31T22:28:10.996132+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:10:00Z,Los Angeles Lakers @ New Orleans Pelicans,tipico_de,totals,Under,225.5,1.85,0.5405,0.491,0.4914,-0.0909,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,onexbet,spreads,Miami Heat,2.5,1.9,0.5263,0.5051,0.5049,-0.0407,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,onexbet,spreads,Oklahoma City Thunder,-2.5,1.97,0.5076,0.4949,0.4951,-0.0246,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,onexbet,totals,Over,226.5,1.89,0.5291,0.5,0.5,-0.055,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,onexbet,totals,Under,226.5,1.97,0.5076,0.5,0.5,-0.0149,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,sport888,spreads,Miami Heat,2.5,1.91,0.5236,0.5051,0.5049,-0.0357,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,sport888,spreads,Oklahoma City Thunder,-2.5,1.91,0.5236,0.4949,0.4951,-0.0543,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,sport888,totals,Over,226.5,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,sport888,totals,Under,226.5,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,codere_it,totals,Over,226.5,1.88,0.5319,0.5,0.5,-0.06,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,codere_it,totals,Under,226.5,1.86,0.5376,0.5,0.5,-0.07,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,williamhill,spreads,Miami Heat,2.5,1.91,0.5236,0.5051,0.5049,-0.0357,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,williamhill,spreads,Oklahoma City Thunder,-2.5,1.91,0.5236,0.4949,0.4951,-0.0543,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,williamhill,totals,Over,226.5,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,williamhill,totals,Under,226.5,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,coolbet,spreads,Miami Heat,2.5,1.9,0.5263,0.5051,0.5049,-0.0407,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,coolbet,spreads,Oklahoma City Thunder,-2.5,1.95,0.5128,0.4949,0.4951,-0.0345,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,coolbet,totals,Over,226.5,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,coolbet,totals,Under,226.5,1.93,0.5181,0.5,0.5,-0.035,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,betonlineag,spreads,Miami Heat,2.0,1.95,0.5128,0.4965,0.4967,-0.0315,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,betonlineag,spreads,Oklahoma City Thunder,-2.0,1.87,0.5348,0.5035,0.5033,-0.0588,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,betonlineag,totals,Over,225.5,1.91,0.5236,0.5024,0.5023,-0.0407,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,betonlineag,totals,Under,225.5,1.91,0.5236,0.4976,0.4977,-0.0493,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,gtbets,spreads,Miami Heat,2.5,1.88,0.5319,0.5051,0.5049,-0.0508,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,gtbets,spreads,Oklahoma City Thunder,-2.5,1.96,0.5102,0.4949,0.4951,-0.0295,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,gtbets,totals,Over,226.5,1.92,0.5208,0.5,0.5,-0.04,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,gtbets,totals,Under,226.5,1.92,0.5208,0.5,0.5,-0.04,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,leovegas_se,spreads,Miami Heat,2.5,1.85,0.5405,0.5051,0.5049,-0.066,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,leovegas_se,spreads,Oklahoma City Thunder,-2.5,1.9,0.5263,0.4949,0.4951,-0.0593,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,leovegas_se,totals,Over,226.5,1.88,0.5319,0.5,0.5,-0.06,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,leovegas_se,totals,Under,226.5,1.85,0.5405,0.5,0.5,-0.075,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,tipico_de,spreads,Miami Heat,2.5,1.9,0.5263,0.5051,0.5049,-0.0407,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,tipico_de,spreads,Oklahoma City Thunder,-2.5,1.8,0.5556,0.4949,0.4951,-0.1088,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,tipico_de,totals,Over,225.5,1.8,0.5556,0.5024,0.5023,-0.0959,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,tipico_de,totals,Under,225.5,1.9,0.5263,0.4976,0.4977,-0.0543,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,nordicbet,totals,Over,225.5,1.86,0.5376,0.5024,0.5023,-0.0658,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,nordicbet,totals,Under,225.5,1.9,0.5263,0.4976,0.4977,-0.0543,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,unibet_se,spreads,Miami Heat,1.5,1.95,0.5128,0.4868,0.4875,-0.0494,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,unibet_se,spreads,Oklahoma City Thunder,-1.5,1.85,0.5405,0.5132,0.5125,-0.0519,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,unibet_nl,spreads,Miami Heat,1.5,1.95,0.5128,0.4868,0.4875,-0.0494,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,unibet_nl,spreads,Oklahoma City Thunder,-1.5,1.85,0.5405,0.5132,0.5125,-0.0519,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,unibet_nl,totals,Over,225.5,1.91,0.5236,0.5024,0.5023,-0.0407,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,unibet_nl,totals,Under,225.5,1.88,0.5319,0.4976,0.4977,-0.0643,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,pmu_fr,totals,Over,225.5,1.73,0.578,0.5024,0.5023,-0.1311,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,pmu_fr,totals,Under,225.5,1.71,0.5848,0.4976,0.4977,-0.1489,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,marathonbet,spreads,Miami Heat,2.5,1.85,0.5405,0.5051,0.5049,-0.066,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,marathonbet,spreads,Oklahoma City Thunder,-2.5,1.9,0.5263,0.4949,0.4951,-0.0593,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,marathonbet,totals,Over,226.5,1.9,0.5263,0.5,0.5,-0.05,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,marathonbet,totals,Under,226.5,1.87,0.5348,0.5,0.5,-0.065,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,matchbook,spreads,Miami Heat,2.5,1.96,0.5102,0.5051,0.5049,-0.0105,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,matchbook,spreads,Oklahoma City Thunder,-2.5,2.0,0.5,0.4949,0.4951,-0.0097,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,matchbook,totals,Over,226.5,1.96,0.5102,0.5,0.5,-0.0201,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,matchbook,totals,Under,226.5,1.94,0.5155,0.5,0.5,-0.03,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,pinnacle,spreads,Miami Heat,2.5,1.93,0.5181,0.5051,0.5049,-0.0256,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,pinnacle,spreads,Oklahoma City Thunder,-2.5,1.97,0.5076,0.4949,0.4951,-0.0246,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,pinnacle,totals,Over,226.0,1.91,0.5236,0.5077,0.5073,-0.031,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,pinnacle,totals,Under,226.0,1.97,0.5076,0.4923,0.4927,-0.0295,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,betanysports,spreads,Miami Heat,2.0,1.91,0.5236,0.4965,0.4967,-0.0513,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,betanysports,spreads,Oklahoma City Thunder,-2.0,1.91,0.5236,0.5035,0.5033,-0.0387,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,betanysports,totals,Over,226.0,1.91,0.5236,0.5077,0.5073,-0.031,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,betanysports,totals,Under,226.0,1.91,0.5236,0.4923,0.4927,-0.059,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,mybookieag,spreads,Miami Heat,2.0,1.91,0.5236,0.4965,0.4967,-0.0513,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,mybookieag,spreads,Oklahoma City Thunder,-2.0,1.91,0.5236,0.5035,0.5033,-0.0387,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,mybookieag,totals,Over,226.5,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,mybookieag,totals,Under,226.5,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,everygame,spreads,Miami Heat,2.5,1.91,0.5236,0.5051,0.5049,-0.0357,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,everygame,spreads,Oklahoma City Thunder,-2.5,1.91,0.5236,0.4949,0.4951,-0.0543,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,everygame,totals,Over,226.0,1.91,0.5236,0.5077,0.5073,-0.031,PAS_EV
+2026-12-31T22:28:10.996132+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:10:00Z,Miami Heat @ Oklahoma City Thunder,everygame,totals,Under,226.0,1.91,0.5236,0.4923,0.4927,-0.059,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,sport888,spreads,New York Knicks,1.5,1.91,0.5236,0.4951,0.4953,-0.054,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,sport888,spreads,Phoenix Suns,-1.5,1.91,0.5236,0.5049,0.5047,-0.036,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,sport888,totals,Over,212.5,1.91,0.5236,0.4858,0.4865,-0.0708,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,sport888,totals,Under,212.5,1.91,0.5236,0.5142,0.5135,-0.0192,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,williamhill,spreads,New York Knicks,1.5,1.91,0.5236,0.4951,0.4953,-0.054,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,williamhill,spreads,Phoenix Suns,-1.5,1.91,0.5236,0.5049,0.5047,-0.036,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,williamhill,totals,Over,212.5,1.91,0.5236,0.4858,0.4865,-0.0708,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,williamhill,totals,Under,212.5,1.91,0.5236,0.5142,0.5135,-0.0192,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,codere_it,totals,Over,212.5,1.88,0.5319,0.4858,0.4865,-0.0854,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,codere_it,totals,Under,212.5,1.86,0.5376,0.5142,0.5135,-0.0449,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,coolbet,spreads,New York Knicks,1.0,1.92,0.5208,0.5,0.5,-0.04,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,coolbet,spreads,Phoenix Suns,-1.0,1.92,0.5208,0.5,0.5,-0.04,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,coolbet,totals,Over,212.0,1.91,0.5236,0.5007,0.5006,-0.0438,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,coolbet,totals,Under,212.0,1.93,0.5181,0.4993,0.4994,-0.0362,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,matchbook,spreads,New York Knicks,1.5,2.0,0.5,0.4951,0.4953,-0.0094,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,matchbook,spreads,Phoenix Suns,-1.5,1.92,0.5208,0.5049,0.5047,-0.031,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,matchbook,totals,Over,212.5,2.0,0.5,0.4858,0.4865,-0.027,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,matchbook,totals,Under,212.5,1.92,0.5208,0.5142,0.5135,-0.0141,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,betonlineag,spreads,New York Knicks,1.5,1.95,0.5128,0.4951,0.4953,-0.0341,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,betonlineag,spreads,Phoenix Suns,-1.5,1.87,0.5348,0.5049,0.5047,-0.0562,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,betonlineag,totals,Over,212.0,1.91,0.5236,0.5007,0.5006,-0.0438,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,betonlineag,totals,Under,212.0,1.91,0.5236,0.4993,0.4994,-0.0462,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,onexbet,spreads,New York Knicks,1.5,1.98,0.5051,0.4951,0.4953,-0.0193,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,onexbet,spreads,Phoenix Suns,-1.5,1.88,0.5319,0.5049,0.5047,-0.0512,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,onexbet,totals,Over,211.5,1.92,0.5208,0.5046,0.5044,-0.0315,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,onexbet,totals,Under,211.5,1.95,0.5128,0.4954,0.4956,-0.0336,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,marathonbet,spreads,New York Knicks,1.5,1.94,0.5155,0.4951,0.4953,-0.0391,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,marathonbet,spreads,Phoenix Suns,-1.5,1.82,0.5495,0.5049,0.5047,-0.0815,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,marathonbet,totals,Over,212.5,1.91,0.5236,0.4858,0.4865,-0.0708,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,marathonbet,totals,Under,212.5,1.86,0.5376,0.5142,0.5135,-0.0449,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,gtbets,spreads,New York Knicks,1.5,1.96,0.5102,0.4951,0.4953,-0.0292,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,gtbets,spreads,Phoenix Suns,-1.5,1.88,0.5319,0.5049,0.5047,-0.0512,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,gtbets,totals,Over,212.0,1.92,0.5208,0.5007,0.5006,-0.0388,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,gtbets,totals,Under,212.0,1.92,0.5208,0.4993,0.4994,-0.0412,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,mybookieag,spreads,New York Knicks,1.5,1.91,0.5236,0.4951,0.4953,-0.054,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,mybookieag,spreads,Phoenix Suns,-1.5,1.91,0.5236,0.5049,0.5047,-0.036,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,mybookieag,totals,Over,212.5,1.91,0.5236,0.4858,0.4865,-0.0708,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,mybookieag,totals,Under,212.5,1.91,0.5236,0.5142,0.5135,-0.0192,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,betanysports,spreads,New York Knicks,1.5,1.91,0.5236,0.4951,0.4953,-0.054,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,betanysports,spreads,Phoenix Suns,-1.5,1.91,0.5236,0.5049,0.5047,-0.036,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,betanysports,totals,Over,212.0,1.91,0.5236,0.5007,0.5006,-0.0438,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,betanysports,totals,Under,212.0,1.91,0.5236,0.4993,0.4994,-0.0462,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,tipico_de,spreads,New York Knicks,1.5,1.83,0.5464,0.4951,0.4953,-0.0936,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,tipico_de,spreads,Phoenix Suns,-1.5,1.87,0.5348,0.5049,0.5047,-0.0562,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,tipico_de,totals,Over,211.5,1.83,0.5464,0.5046,0.5044,-0.0769,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,tipico_de,totals,Under,211.5,1.87,0.5348,0.4954,0.4956,-0.0732,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,leovegas_se,spreads,New York Knicks,1.5,1.88,0.5319,0.4951,0.4953,-0.0688,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,leovegas_se,spreads,Phoenix Suns,-1.5,1.85,0.5405,0.5049,0.5047,-0.0663,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,leovegas_se,totals,Over,212.5,1.9,0.5263,0.4858,0.4865,-0.0757,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,leovegas_se,totals,Under,212.5,1.85,0.5405,0.5142,0.5135,-0.05,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,nordicbet,totals,Over,212.5,1.9,0.5263,0.4858,0.4865,-0.0757,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,nordicbet,totals,Under,212.5,1.86,0.5376,0.5142,0.5135,-0.0449,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,pmu_fr,totals,Over,212.5,1.72,0.5814,0.4858,0.4865,-0.1632,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,pmu_fr,totals,Under,212.5,1.72,0.5814,0.5142,0.5135,-0.1168,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,unibet_nl,spreads,New York Knicks,1.5,1.92,0.5208,0.4951,0.4953,-0.049,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,unibet_nl,spreads,Phoenix Suns,-1.5,1.88,0.5319,0.5049,0.5047,-0.0512,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,unibet_nl,totals,Over,212.5,1.91,0.5236,0.4858,0.4865,-0.0708,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,unibet_nl,totals,Under,212.5,1.89,0.5291,0.5142,0.5135,-0.0295,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,unibet_se,spreads,New York Knicks,1.5,1.92,0.5208,0.4951,0.4953,-0.049,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,unibet_se,spreads,Phoenix Suns,-1.5,1.88,0.5319,0.5049,0.5047,-0.0512,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,everygame,spreads,New York Knicks,1.5,1.91,0.5236,0.4951,0.4953,-0.054,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,everygame,spreads,Phoenix Suns,-1.5,1.91,0.5236,0.5049,0.5047,-0.036,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,everygame,totals,Over,212.5,1.91,0.5236,0.4858,0.4865,-0.0708,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,everygame,totals,Under,212.5,1.91,0.5236,0.5142,0.5135,-0.0192,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,pinnacle,spreads,New York Knicks,2.0,1.93,0.5181,0.5026,0.5024,-0.0303,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,pinnacle,spreads,Phoenix Suns,-2.0,1.95,0.5128,0.4974,0.4976,-0.0298,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,pinnacle,totals,Over,212.5,1.99,0.5025,0.4858,0.4865,-0.0319,PAS_EV
+2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,pinnacle,totals,Under,212.5,1.88,0.5319,0.5142,0.5135,-0.0346,PAS_EV
