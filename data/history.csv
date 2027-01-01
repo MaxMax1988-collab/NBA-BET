@@ -6192,3 +6192,358 @@ snapshot_utc,event_id,commence_time,match,bookmaker,market,selection,point,odds,
 2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,pinnacle,spreads,Phoenix Suns,-2.0,1.95,0.5128,0.4974,0.4976,-0.0298,PAS_EV
 2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,pinnacle,totals,Over,212.5,1.99,0.5025,0.4858,0.4865,-0.0319,PAS_EV
 2026-12-31T22:28:10.996132+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,pinnacle,totals,Under,212.5,1.88,0.5319,0.5142,0.5135,-0.0346,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,sport888,spreads,New York Knicks,13.5,1.8,0.5556,0.5139,0.5132,-0.0762,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,sport888,spreads,Phoenix Suns,-13.5,1.91,0.5236,0.4861,0.4868,-0.0702,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,sport888,totals,Over,226.5,1.85,0.5405,0.5078,0.5074,-0.0613,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,sport888,totals,Under,226.5,1.85,0.5405,0.4922,0.4926,-0.0887,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,williamhill,spreads,New York Knicks,13.5,1.8,0.5556,0.5139,0.5132,-0.0762,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,williamhill,spreads,Phoenix Suns,-13.5,1.91,0.5236,0.4861,0.4868,-0.0702,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,williamhill,totals,Over,226.5,1.85,0.5405,0.5078,0.5074,-0.0613,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,williamhill,totals,Under,226.5,1.85,0.5405,0.4922,0.4926,-0.0887,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,coolbet,spreads,New York Knicks,12.5,1.95,0.5128,0.4991,0.4992,-0.0266,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,coolbet,spreads,Phoenix Suns,-12.5,1.8,0.5556,0.5009,0.5008,-0.0985,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,coolbet,totals,Over,226.5,1.85,0.5405,0.5078,0.5074,-0.0613,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,coolbet,totals,Under,226.5,1.95,0.5128,0.4922,0.4926,-0.0395,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,matchbook,spreads,Phoenix Suns,-9.5,1.51,0.6623,0.6098,0.6045,-0.0872,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,marathonbet,spreads,New York Knicks,12.5,1.85,0.5405,0.4991,0.4992,-0.0766,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,marathonbet,spreads,Phoenix Suns,-12.5,1.89,0.5291,0.5009,0.5008,-0.0534,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,marathonbet,totals,Over,226.5,1.89,0.5291,0.5078,0.5074,-0.041,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,marathonbet,totals,Under,226.5,1.86,0.5376,0.4922,0.4926,-0.0838,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,gtbets,spreads,New York Knicks,12.5,1.85,0.5405,0.4991,0.4992,-0.0766,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,gtbets,spreads,Phoenix Suns,-12.5,1.93,0.5181,0.5009,0.5008,-0.0334,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,gtbets,totals,Over,228.5,1.93,0.5181,0.4913,0.4917,-0.051,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,gtbets,totals,Under,228.5,1.85,0.5405,0.5087,0.5083,-0.0597,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,mybookieag,spreads,New York Knicks,12.5,1.85,0.5405,0.4991,0.4992,-0.0766,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,mybookieag,spreads,Phoenix Suns,-12.5,1.9,0.5263,0.5009,0.5008,-0.0484,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,mybookieag,totals,Over,227.5,1.95,0.5128,0.4868,0.4875,-0.0494,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,mybookieag,totals,Under,227.5,1.85,0.5405,0.5132,0.5125,-0.0519,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,tipico_de,spreads,New York Knicks,12.5,1.8,0.5556,0.4991,0.4992,-0.1015,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,tipico_de,spreads,Phoenix Suns,-12.5,1.85,0.5405,0.5009,0.5008,-0.0734,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,tipico_de,totals,Over,228.5,1.85,0.5405,0.4913,0.4917,-0.0903,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,tipico_de,totals,Under,228.5,1.8,0.5556,0.5087,0.5083,-0.0851,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,betsson,totals,Over,226.5,1.73,0.578,0.5078,0.5074,-0.1222,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,betsson,totals,Under,226.5,1.95,0.5128,0.4922,0.4926,-0.0395,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,pmu_fr,totals,Over,225.5,1.66,0.6024,0.5174,0.5166,-0.1425,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,pmu_fr,totals,Under,225.5,1.78,0.5618,0.4826,0.4834,-0.1395,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,unibet_nl,spreads,New York Knicks,13.5,1.82,0.5495,0.5139,0.5132,-0.066,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,unibet_nl,spreads,Phoenix Suns,-13.5,1.91,0.5236,0.4861,0.4868,-0.0702,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,unibet_nl,totals,Over,225.5,1.8,0.5556,0.5174,0.5166,-0.0702,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,unibet_nl,totals,Under,225.5,1.93,0.5181,0.4826,0.4834,-0.067,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,unibet_se,spreads,New York Knicks,12.5,1.92,0.5208,0.4991,0.4992,-0.0416,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,unibet_se,spreads,Phoenix Suns,-12.5,1.81,0.5525,0.5009,0.5008,-0.0935,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,pinnacle,spreads,New York Knicks,8.5,1.87,0.5348,0.5066,0.5063,-0.0533,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,pinnacle,spreads,Phoenix Suns,-8.5,1.92,0.5208,0.4934,0.4937,-0.052,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,pinnacle,totals,Over,230.0,1.92,0.5208,0.4934,0.4937,-0.052,PAS_EV
+2027-01-01T03:56:47.579611+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,New York Knicks @ Phoenix Suns,pinnacle,totals,Under,230.0,1.87,0.5348,0.5066,0.5063,-0.0533,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,sport888,spreads,San Antonio Spurs,-13.5,2.0,0.5,0.4638,0.4656,-0.0688,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,sport888,spreads,Washington Wizards,13.5,1.73,0.578,0.5362,0.5344,-0.0755,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,sport888,totals,Over,217.5,1.8,0.5556,0.5041,0.5039,-0.0931,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,sport888,totals,Under,217.5,1.95,0.5128,0.4959,0.4961,-0.0325,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,codere_it,totals,Over,217.5,1.78,0.5618,0.5041,0.5039,-0.1031,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,codere_it,totals,Under,217.5,1.86,0.5376,0.4959,0.4961,-0.0772,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,williamhill,spreads,San Antonio Spurs,-13.5,2.0,0.5,0.4638,0.4656,-0.0688,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,williamhill,spreads,Washington Wizards,13.5,1.73,0.578,0.5362,0.5344,-0.0755,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,williamhill,totals,Over,217.5,1.8,0.5556,0.5041,0.5039,-0.0931,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,williamhill,totals,Under,217.5,1.95,0.5128,0.4959,0.4961,-0.0325,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,matchbook,spreads,San Antonio Spurs,-12.5,1.57,0.6369,0.509,0.5086,-0.2015,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,matchbook,spreads,Washington Wizards,12.5,1.9,0.5263,0.491,0.4914,-0.0663,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,matchbook,totals,Over,215.5,1.6,0.625,0.5531,0.5504,-0.1193,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,matchbook,totals,Under,215.5,1.98,0.5051,0.4469,0.4496,-0.1099,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,coolbet,spreads,San Antonio Spurs,-12.5,1.92,0.5208,0.509,0.5086,-0.0235,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,coolbet,spreads,Washington Wizards,12.5,1.92,0.5208,0.491,0.4914,-0.0565,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,coolbet,totals,Over,217.5,1.92,0.5208,0.5041,0.5039,-0.0326,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,coolbet,totals,Under,217.5,1.92,0.5208,0.4959,0.4961,-0.0474,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,onexbet,spreads,San Antonio Spurs,-12.5,1.93,0.5181,0.509,0.5086,-0.0184,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,onexbet,spreads,Washington Wizards,12.5,1.93,0.5181,0.491,0.4914,-0.0516,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,onexbet,totals,Over,217.5,1.93,0.5181,0.5041,0.5039,-0.0276,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,onexbet,totals,Under,217.5,1.93,0.5181,0.4959,0.4961,-0.0424,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,gtbets,spreads,San Antonio Spurs,-12.5,1.92,0.5208,0.509,0.5086,-0.0235,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,gtbets,spreads,Washington Wizards,12.5,1.92,0.5208,0.491,0.4914,-0.0565,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,gtbets,totals,Over,217.5,1.92,0.5208,0.5041,0.5039,-0.0326,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,gtbets,totals,Under,217.5,1.92,0.5208,0.4959,0.4961,-0.0474,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,betonlineag,spreads,San Antonio Spurs,-12.5,1.91,0.5236,0.509,0.5086,-0.0286,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,betonlineag,spreads,Washington Wizards,12.5,1.91,0.5236,0.491,0.4914,-0.0614,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,betonlineag,totals,Over,217.5,1.95,0.5128,0.5041,0.5039,-0.0175,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,betonlineag,totals,Under,217.5,1.87,0.5348,0.4959,0.4961,-0.0722,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,marathonbet,spreads,San Antonio Spurs,-12.5,1.85,0.5405,0.509,0.5086,-0.0591,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,marathonbet,spreads,Washington Wizards,12.5,1.9,0.5263,0.491,0.4914,-0.0663,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,marathonbet,totals,Over,217.5,1.9,0.5263,0.5041,0.5039,-0.0427,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,marathonbet,totals,Under,217.5,1.87,0.5348,0.4959,0.4961,-0.0722,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,betanysports,spreads,San Antonio Spurs,-13.0,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,betanysports,spreads,Washington Wizards,13.0,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,betanysports,totals,Over,217.5,1.91,0.5236,0.5041,0.5039,-0.0376,PAS_EV
+2027-01-01T03:56:47.579611+00:00,6aaf2faa33b42f9639075b084d480ddb,2027-01-01T22:10:00Z,San Antonio Spurs @ Washington Wizards,betanysports,totals,Under,217.5,1.91,0.5236,0.4959,0.4961,-0.0524,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,onexbet,spreads,Detroit Pistons,-6.5,1.96,0.5102,0.4985,0.4986,-0.0228,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,onexbet,spreads,Orlando Magic,6.5,1.91,0.5236,0.5015,0.5014,-0.0422,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,onexbet,totals,Over,210.5,1.96,0.5102,0.4894,0.4899,-0.0398,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,onexbet,totals,Under,210.5,1.91,0.5236,0.5106,0.5101,-0.0257,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,sport888,spreads,Detroit Pistons,-6.5,1.91,0.5236,0.4985,0.4986,-0.0478,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,sport888,spreads,Orlando Magic,6.5,1.91,0.5236,0.5015,0.5014,-0.0422,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,sport888,totals,Over,210.5,1.95,0.5128,0.4894,0.4899,-0.0447,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,sport888,totals,Under,210.5,1.8,0.5556,0.5106,0.5101,-0.0818,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,williamhill,spreads,Detroit Pistons,-6.5,1.91,0.5236,0.4985,0.4986,-0.0478,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,williamhill,spreads,Orlando Magic,6.5,1.91,0.5236,0.5015,0.5014,-0.0422,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,williamhill,totals,Over,210.5,1.95,0.5128,0.4894,0.4899,-0.0447,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,williamhill,totals,Under,210.5,1.8,0.5556,0.5106,0.5101,-0.0818,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,codere_it,totals,Over,209.5,1.78,0.5618,0.5096,0.5091,-0.0938,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,codere_it,totals,Under,209.5,1.86,0.5376,0.4904,0.4909,-0.0869,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,coolbet,spreads,Detroit Pistons,-6.5,1.92,0.5208,0.4985,0.4986,-0.0428,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,coolbet,spreads,Orlando Magic,6.5,1.92,0.5208,0.5015,0.5014,-0.0372,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,coolbet,totals,Over,210.0,1.95,0.5128,0.4935,0.4938,-0.037,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,coolbet,totals,Under,210.0,1.9,0.5263,0.5065,0.5062,-0.0383,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,matchbook,spreads,Detroit Pistons,-8.5,1.98,0.5051,0.4176,0.4217,-0.165,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,matchbook,spreads,Orlando Magic,8.5,1.42,0.7042,0.5824,0.5783,-0.1788,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,matchbook,totals,Over,209.5,1.54,0.6494,0.5096,0.5091,-0.216,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,matchbook,totals,Under,209.5,1.71,0.5848,0.4904,0.4909,-0.1605,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,unibet_nl,spreads,Detroit Pistons,-5.5,1.83,0.5464,0.5172,0.5163,-0.0552,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,unibet_nl,spreads,Orlando Magic,5.5,1.96,0.5102,0.4828,0.4837,-0.0519,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,unibet_nl,totals,Over,209.5,1.88,0.5319,0.5096,0.5091,-0.0429,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,unibet_nl,totals,Under,209.5,1.92,0.5208,0.4904,0.4909,-0.0574,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,pmu_fr,totals,Over,209.5,1.71,0.5848,0.5096,0.5091,-0.1295,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,pmu_fr,totals,Under,209.5,1.73,0.578,0.4904,0.4909,-0.1507,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,unibet_se,spreads,Detroit Pistons,-5.5,1.83,0.5464,0.5172,0.5163,-0.0552,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,unibet_se,spreads,Orlando Magic,5.5,1.96,0.5102,0.4828,0.4837,-0.0519,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,marathonbet,spreads,Detroit Pistons,-6.5,1.9,0.5263,0.4985,0.4986,-0.0527,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,marathonbet,spreads,Orlando Magic,6.5,1.85,0.5405,0.5015,0.5014,-0.0723,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,marathonbet,totals,Over,210.5,1.91,0.5236,0.4894,0.4899,-0.0643,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,marathonbet,totals,Under,210.5,1.86,0.5376,0.5106,0.5101,-0.0512,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,betonlineag,spreads,Detroit Pistons,-7.0,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,betonlineag,spreads,Orlando Magic,7.0,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,betonlineag,totals,Over,209.0,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,betonlineag,totals,Under,209.0,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,betanysports,spreads,Detroit Pistons,-7.0,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,betanysports,spreads,Orlando Magic,7.0,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,betanysports,totals,Over,209.5,1.91,0.5236,0.5096,0.5091,-0.0277,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,betanysports,totals,Under,209.5,1.91,0.5236,0.4904,0.4909,-0.0623,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,gtbets,spreads,Detroit Pistons,-7.5,1.96,0.5102,0.4896,0.4901,-0.0394,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,gtbets,spreads,Orlando Magic,7.5,1.88,0.5319,0.5104,0.5099,-0.0414,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,gtbets,totals,Over,210.5,1.92,0.5208,0.4894,0.4899,-0.0594,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,gtbets,totals,Under,210.5,1.92,0.5208,0.5106,0.5101,-0.0206,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,leovegas_se,spreads,Detroit Pistons,-6.5,1.85,0.5405,0.4985,0.4986,-0.0777,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,leovegas_se,spreads,Orlando Magic,6.5,1.88,0.5319,0.5015,0.5014,-0.0573,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,leovegas_se,totals,Over,209.5,1.83,0.5464,0.5096,0.5091,-0.0684,PAS_EV
+2027-01-01T03:56:47.579611+00:00,fd7f1e2627194d4c3aac56e52b2313f2,2027-01-02T00:40:00Z,Orlando Magic @ Detroit Pistons,leovegas_se,totals,Under,209.5,1.92,0.5208,0.4904,0.4909,-0.0574,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,sport888,spreads,Los Angeles Clippers,8.5,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,sport888,spreads,Toronto Raptors,-8.5,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,sport888,totals,Over,217.5,1.91,0.5236,0.5013,0.5012,-0.0426,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,sport888,totals,Under,217.5,1.91,0.5236,0.4987,0.4988,-0.0474,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,codere_it,totals,Over,217.5,1.82,0.5495,0.5013,0.5012,-0.0877,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,codere_it,totals,Under,217.5,1.82,0.5495,0.4987,0.4988,-0.0923,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,williamhill,spreads,Los Angeles Clippers,8.5,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,williamhill,spreads,Toronto Raptors,-8.5,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,williamhill,totals,Over,217.5,1.91,0.5236,0.5013,0.5012,-0.0426,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,williamhill,totals,Under,217.5,1.91,0.5236,0.4987,0.4988,-0.0474,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,onexbet,spreads,Los Angeles Clippers,8.5,1.93,0.5181,0.5,0.5,-0.035,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,onexbet,spreads,Toronto Raptors,-8.5,1.93,0.5181,0.5,0.5,-0.035,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,onexbet,totals,Over,217.5,1.94,0.5155,0.5013,0.5012,-0.0276,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,onexbet,totals,Under,217.5,1.93,0.5181,0.4987,0.4988,-0.0374,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,coolbet,spreads,Los Angeles Clippers,8.0,1.93,0.5181,0.4974,0.4975,-0.0398,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,coolbet,spreads,Toronto Raptors,-8.0,1.91,0.5236,0.5026,0.5025,-0.0403,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,coolbet,totals,Over,217.0,1.91,0.5236,0.5026,0.5025,-0.0403,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,coolbet,totals,Under,217.0,1.93,0.5181,0.4974,0.4975,-0.0398,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,nordicbet,totals,Over,217.5,1.86,0.5376,0.5013,0.5012,-0.0677,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,nordicbet,totals,Under,217.5,1.9,0.5263,0.4987,0.4988,-0.0524,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,betsson,totals,Over,217.5,1.86,0.5376,0.5013,0.5012,-0.0677,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,betsson,totals,Under,217.5,1.9,0.5263,0.4987,0.4988,-0.0524,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,marathonbet,spreads,Los Angeles Clippers,8.5,1.88,0.5319,0.5,0.5,-0.06,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,marathonbet,spreads,Toronto Raptors,-8.5,1.88,0.5319,0.5,0.5,-0.06,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,marathonbet,totals,Over,217.5,1.89,0.5291,0.5013,0.5012,-0.0526,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,marathonbet,totals,Under,217.5,1.88,0.5319,0.4987,0.4988,-0.0623,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,betonlineag,spreads,Los Angeles Clippers,8.5,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,betonlineag,spreads,Toronto Raptors,-8.5,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,betonlineag,totals,Over,217.5,1.91,0.5236,0.5013,0.5012,-0.0426,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,betonlineag,totals,Under,217.5,1.91,0.5236,0.4987,0.4988,-0.0474,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,gtbets,spreads,Los Angeles Clippers,7.5,1.96,0.5102,0.4896,0.4901,-0.0394,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,gtbets,spreads,Toronto Raptors,-7.5,1.88,0.5319,0.5104,0.5099,-0.0414,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,gtbets,totals,Over,217.5,1.88,0.5319,0.5013,0.5012,-0.0577,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,gtbets,totals,Under,217.5,1.96,0.5102,0.4987,0.4988,-0.0224,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,leovegas_se,spreads,Los Angeles Clippers,8.5,1.88,0.5319,0.5,0.5,-0.06,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,leovegas_se,spreads,Toronto Raptors,-8.5,1.88,0.5319,0.5,0.5,-0.06,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,leovegas_se,totals,Over,217.5,1.88,0.5319,0.5013,0.5012,-0.0577,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,leovegas_se,totals,Under,217.5,1.85,0.5405,0.4987,0.4988,-0.0773,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,betanysports,spreads,Los Angeles Clippers,8.5,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,betanysports,spreads,Toronto Raptors,-8.5,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,betanysports,totals,Over,217.5,1.91,0.5236,0.5013,0.5012,-0.0426,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,betanysports,totals,Under,217.5,1.91,0.5236,0.4987,0.4988,-0.0474,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,matchbook,spreads,Los Angeles Clippers,10.5,1.53,0.6536,0.569,0.5656,-0.1346,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,matchbook,totals,Over,218.5,1.84,0.5435,0.4903,0.4908,-0.0969,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,matchbook,totals,Under,218.5,1.77,0.565,0.5097,0.5092,-0.0987,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,mybookieag,spreads,Los Angeles Clippers,8.5,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2027-01-01T03:56:47.579611+00:00,4bf3ad85e25b0ca7e0a5a6931312fc6c,2027-01-02T00:40:00Z,Los Angeles Clippers @ Toronto Raptors,mybookieag,spreads,Toronto Raptors,-8.5,1.91,0.5236,0.5,0.5,-0.045,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,onexbet,spreads,Milwaukee Bucks,11.5,1.91,0.5236,0.5029,0.5027,-0.0398,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,onexbet,spreads,Philadelphia 76ers,-11.5,1.96,0.5102,0.4971,0.4973,-0.0253,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,onexbet,totals,Over,225.5,1.93,0.5181,0.5012,0.5012,-0.0327,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,onexbet,totals,Under,225.5,1.93,0.5181,0.4988,0.4988,-0.0373,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,codere_it,totals,Over,225.5,1.84,0.5435,0.5012,0.5012,-0.0778,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,codere_it,totals,Under,225.5,1.8,0.5556,0.4988,0.4988,-0.1021,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,sport888,spreads,Milwaukee Bucks,11.5,1.91,0.5236,0.5029,0.5027,-0.0398,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,sport888,spreads,Philadelphia 76ers,-11.5,1.91,0.5236,0.4971,0.4973,-0.0502,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,sport888,totals,Over,225.5,1.91,0.5236,0.5012,0.5012,-0.0428,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,sport888,totals,Under,225.5,1.91,0.5236,0.4988,0.4988,-0.0472,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,williamhill,spreads,Milwaukee Bucks,11.5,1.91,0.5236,0.5029,0.5027,-0.0398,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,williamhill,spreads,Philadelphia 76ers,-11.5,1.91,0.5236,0.4971,0.4973,-0.0502,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,williamhill,totals,Over,225.5,1.91,0.5236,0.5012,0.5012,-0.0428,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,williamhill,totals,Under,225.5,1.91,0.5236,0.4988,0.4988,-0.0472,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,mybookieag,totals,Over,225.5,1.91,0.5236,0.5012,0.5012,-0.0428,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,mybookieag,totals,Under,225.5,1.91,0.5236,0.4988,0.4988,-0.0472,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,coolbet,spreads,Milwaukee Bucks,11.5,1.93,0.5181,0.5029,0.5027,-0.0298,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,coolbet,spreads,Philadelphia 76ers,-11.5,1.91,0.5236,0.4971,0.4973,-0.0502,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,coolbet,totals,Over,225.5,1.93,0.5181,0.5012,0.5012,-0.0327,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,coolbet,totals,Under,225.5,1.91,0.5236,0.4988,0.4988,-0.0472,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,betsson,totals,Over,224.5,1.88,0.5319,0.5,0.5,-0.06,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,betsson,totals,Under,224.5,1.88,0.5319,0.5,0.5,-0.06,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,nordicbet,totals,Over,224.5,1.88,0.5319,0.5,0.5,-0.06,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,nordicbet,totals,Under,224.5,1.88,0.5319,0.5,0.5,-0.06,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,matchbook,spreads,Milwaukee Bucks,11.5,1.71,0.5848,0.5029,0.5027,-0.1404,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,matchbook,spreads,Philadelphia 76ers,-11.5,1.77,0.565,0.4971,0.4973,-0.1198,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,matchbook,totals,Over,225.5,1.68,0.5952,0.5012,0.5012,-0.158,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,matchbook,totals,Under,225.5,1.88,0.5319,0.4988,0.4988,-0.0622,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,betonlineag,spreads,Milwaukee Bucks,11.5,1.91,0.5236,0.5029,0.5027,-0.0398,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,betonlineag,spreads,Philadelphia 76ers,-11.5,1.91,0.5236,0.4971,0.4973,-0.0502,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,betonlineag,totals,Over,225.5,1.91,0.5236,0.5012,0.5012,-0.0428,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,betonlineag,totals,Under,225.5,1.91,0.5236,0.4988,0.4988,-0.0472,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,marathonbet,spreads,Milwaukee Bucks,11.5,1.85,0.5405,0.5029,0.5027,-0.07,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,marathonbet,spreads,Philadelphia 76ers,-11.5,1.9,0.5263,0.4971,0.4973,-0.0551,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,marathonbet,totals,Over,225.5,1.89,0.5291,0.5012,0.5012,-0.0528,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,marathonbet,totals,Under,225.5,1.89,0.5291,0.4988,0.4988,-0.0572,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,gtbets,spreads,Milwaukee Bucks,11.5,1.92,0.5208,0.5029,0.5027,-0.0348,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,gtbets,spreads,Philadelphia 76ers,-11.5,1.92,0.5208,0.4971,0.4973,-0.0452,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,gtbets,totals,Over,225.5,1.92,0.5208,0.5012,0.5012,-0.0377,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,gtbets,totals,Under,225.5,1.92,0.5208,0.4988,0.4988,-0.0423,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,leovegas_se,spreads,Milwaukee Bucks,11.5,1.83,0.5464,0.5029,0.5027,-0.08,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,leovegas_se,spreads,Philadelphia 76ers,-11.5,1.9,0.5263,0.4971,0.4973,-0.0551,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,leovegas_se,totals,Over,225.5,1.88,0.5319,0.5012,0.5012,-0.0578,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,leovegas_se,totals,Under,225.5,1.88,0.5319,0.4988,0.4988,-0.0622,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,betanysports,spreads,Milwaukee Bucks,11.5,1.91,0.5236,0.5029,0.5027,-0.0398,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,betanysports,spreads,Philadelphia 76ers,-11.5,1.91,0.5236,0.4971,0.4973,-0.0502,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,betanysports,totals,Over,225.5,1.91,0.5236,0.5012,0.5012,-0.0428,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,betanysports,totals,Under,225.5,1.91,0.5236,0.4988,0.4988,-0.0472,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,unibet_se,spreads,Milwaukee Bucks,10.5,1.95,0.5128,0.4868,0.4875,-0.0494,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,unibet_se,spreads,Philadelphia 76ers,-10.5,1.85,0.5405,0.5132,0.5125,-0.0519,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,unibet_nl,spreads,Milwaukee Bucks,10.5,1.95,0.5128,0.4868,0.4875,-0.0494,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,unibet_nl,spreads,Philadelphia 76ers,-10.5,1.85,0.5405,0.5132,0.5125,-0.0519,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,unibet_nl,totals,Over,225.5,1.91,0.5236,0.5012,0.5012,-0.0428,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,unibet_nl,totals,Under,225.5,1.89,0.5291,0.4988,0.4988,-0.0572,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,pmu_fr,totals,Over,225.5,1.72,0.5814,0.5012,0.5012,-0.138,PAS_EV
+2027-01-01T03:56:47.579611+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Philadelphia 76ers @ Milwaukee Bucks,pmu_fr,totals,Under,225.5,1.72,0.5814,0.4988,0.4988,-0.142,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,sport888,spreads,Dallas Mavericks,15.5,1.91,0.5236,0.5036,0.5034,-0.0384,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,sport888,spreads,Houston Rockets,-15.5,1.91,0.5236,0.4964,0.4966,-0.0516,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,sport888,totals,Over,220.5,1.8,0.5556,0.5047,0.5045,-0.0919,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,sport888,totals,Under,220.5,1.95,0.5128,0.4953,0.4955,-0.0337,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,codere_it,totals,Over,220.5,1.82,0.5495,0.5047,0.5045,-0.0819,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,codere_it,totals,Under,220.5,1.81,0.5525,0.4953,0.4955,-0.1031,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,williamhill,spreads,Dallas Mavericks,15.5,1.91,0.5236,0.5036,0.5034,-0.0384,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,williamhill,spreads,Houston Rockets,-15.5,1.91,0.5236,0.4964,0.4966,-0.0516,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,williamhill,totals,Over,220.5,1.8,0.5556,0.5047,0.5045,-0.0919,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,williamhill,totals,Under,220.5,1.95,0.5128,0.4953,0.4955,-0.0337,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,coolbet,spreads,Dallas Mavericks,15.5,1.93,0.5181,0.5036,0.5034,-0.0284,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,coolbet,spreads,Houston Rockets,-15.5,1.91,0.5236,0.4964,0.4966,-0.0516,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,coolbet,totals,Over,220.5,1.9,0.5263,0.5047,0.5045,-0.0415,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,coolbet,totals,Under,220.5,1.95,0.5128,0.4953,0.4955,-0.0337,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,onexbet,spreads,Dallas Mavericks,15.5,1.88,0.5319,0.5036,0.5034,-0.0535,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,onexbet,spreads,Houston Rockets,-15.5,1.98,0.5051,0.4964,0.4966,-0.0168,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,onexbet,totals,Over,220.5,1.92,0.5208,0.5047,0.5045,-0.0314,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,onexbet,totals,Under,220.5,1.95,0.5128,0.4953,0.4955,-0.0337,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,unibet_se,spreads,Dallas Mavericks,15.5,1.89,0.5291,0.5036,0.5034,-0.0485,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,unibet_se,spreads,Houston Rockets,-15.5,1.91,0.5236,0.4964,0.4966,-0.0516,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,pmu_fr,totals,Over,222.5,1.83,0.5464,0.4697,0.4712,-0.1377,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,pmu_fr,totals,Under,222.5,1.62,0.6173,0.5303,0.5288,-0.1433,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,unibet_nl,spreads,Dallas Mavericks,15.5,1.89,0.5291,0.5036,0.5034,-0.0485,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,unibet_nl,spreads,Houston Rockets,-15.5,1.91,0.5236,0.4964,0.4966,-0.0516,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,unibet_nl,totals,Under,222.5,1.79,0.5587,0.5303,0.5288,-0.0535,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,marathonbet,spreads,Dallas Mavericks,15.5,1.83,0.5464,0.5036,0.5034,-0.0787,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,marathonbet,spreads,Houston Rockets,-15.5,1.93,0.5181,0.4964,0.4966,-0.0416,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,marathonbet,totals,Over,220.5,1.87,0.5348,0.5047,0.5045,-0.0566,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,marathonbet,totals,Under,220.5,1.9,0.5263,0.4953,0.4955,-0.0585,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,nordicbet,totals,Over,220.5,1.86,0.5376,0.5047,0.5045,-0.0617,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,nordicbet,totals,Under,220.5,1.9,0.5263,0.4953,0.4955,-0.0585,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,betsson,totals,Over,220.5,1.86,0.5376,0.5047,0.5045,-0.0617,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,betsson,totals,Under,220.5,1.9,0.5263,0.4953,0.4955,-0.0585,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,gtbets,spreads,Dallas Mavericks,15.5,1.92,0.5208,0.5036,0.5034,-0.0334,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,gtbets,spreads,Houston Rockets,-15.5,1.92,0.5208,0.4964,0.4966,-0.0466,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,gtbets,totals,Over,220.5,1.96,0.5102,0.5047,0.5045,-0.0112,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,gtbets,totals,Under,220.5,1.88,0.5319,0.4953,0.4955,-0.0684,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,betonlineag,spreads,Dallas Mavericks,15.5,1.91,0.5236,0.5036,0.5034,-0.0384,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,betonlineag,spreads,Houston Rockets,-15.5,1.91,0.5236,0.4964,0.4966,-0.0516,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,betonlineag,totals,Over,220.0,1.87,0.5348,0.5105,0.5099,-0.0464,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,betonlineag,totals,Under,220.0,1.95,0.5128,0.4895,0.4901,-0.0444,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,matchbook,spreads,Dallas Mavericks,15.5,1.8,0.5556,0.5036,0.5034,-0.0938,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,matchbook,spreads,Houston Rockets,-15.5,1.85,0.5405,0.4964,0.4966,-0.0814,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,matchbook,totals,Over,220.5,1.83,0.5464,0.5047,0.5045,-0.0768,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,matchbook,totals,Under,220.5,1.89,0.5291,0.4953,0.4955,-0.0635,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,mybookieag,spreads,Dallas Mavericks,15.0,1.91,0.5236,0.4961,0.4963,-0.052,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,mybookieag,spreads,Houston Rockets,-15.0,1.91,0.5236,0.5039,0.5037,-0.038,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,mybookieag,totals,Over,220.5,1.91,0.5236,0.5047,0.5045,-0.0364,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,mybookieag,totals,Under,220.5,1.91,0.5236,0.4953,0.4955,-0.0536,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,pinnacle,spreads,Dallas Mavericks,15.0,1.96,0.5102,0.4961,0.4963,-0.0272,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,pinnacle,spreads,Houston Rockets,-15.0,1.93,0.5181,0.5039,0.5037,-0.0279,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,pinnacle,totals,Over,221.0,1.93,0.5181,0.5013,0.5012,-0.0326,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,pinnacle,totals,Under,221.0,1.94,0.5155,0.4987,0.4988,-0.0324,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,leovegas_se,spreads,Dallas Mavericks,15.5,1.85,0.5405,0.5036,0.5034,-0.0686,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,leovegas_se,spreads,Houston Rockets,-15.5,1.88,0.5319,0.4964,0.4966,-0.0665,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,leovegas_se,totals,Over,220.5,1.88,0.5319,0.5047,0.5045,-0.0516,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,leovegas_se,totals,Under,220.5,1.88,0.5319,0.4953,0.4955,-0.0684,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,betanysports,spreads,Dallas Mavericks,15.0,1.91,0.5236,0.4961,0.4963,-0.052,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,betanysports,spreads,Houston Rockets,-15.0,1.91,0.5236,0.5039,0.5037,-0.038,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,betanysports,totals,Over,220.5,1.91,0.5236,0.5047,0.5045,-0.0364,PAS_EV
+2027-01-01T03:56:47.579611+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Dallas Mavericks @ Houston Rockets,betanysports,totals,Under,220.5,1.91,0.5236,0.4953,0.4955,-0.0536,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,sport888,spreads,Boston Celtics,-7.5,1.91,0.5236,0.509,0.5085,-0.0287,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,sport888,spreads,Utah Jazz,7.5,1.91,0.5236,0.491,0.4915,-0.0613,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,sport888,totals,Over,223.5,1.91,0.5236,0.5024,0.5023,-0.0406,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,sport888,totals,Under,223.5,1.91,0.5236,0.4976,0.4977,-0.0494,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,williamhill,spreads,Boston Celtics,-7.5,1.91,0.5236,0.509,0.5085,-0.0287,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,williamhill,spreads,Utah Jazz,7.5,1.91,0.5236,0.491,0.4915,-0.0613,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,williamhill,totals,Over,223.5,1.91,0.5236,0.5024,0.5023,-0.0406,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,williamhill,totals,Under,223.5,1.91,0.5236,0.4976,0.4977,-0.0494,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,codere_it,totals,Over,223.5,1.8,0.5556,0.5024,0.5023,-0.0958,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,codere_it,totals,Under,223.5,1.84,0.5435,0.4976,0.4977,-0.0843,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,unibet_se,spreads,Boston Celtics,-6.5,1.79,0.5587,0.5302,0.5287,-0.0537,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,pmu_fr,totals,Over,224.5,1.73,0.578,0.4955,0.4958,-0.1423,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,pmu_fr,totals,Under,224.5,1.71,0.5848,0.5045,0.5042,-0.1378,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,unibet_nl,spreads,Boston Celtics,-6.5,1.79,0.5587,0.5302,0.5287,-0.0537,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,unibet_nl,totals,Over,224.5,1.92,0.5208,0.4955,0.4958,-0.0481,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,unibet_nl,totals,Under,224.5,1.88,0.5319,0.5045,0.5042,-0.052,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,coolbet,spreads,Boston Celtics,-7.5,1.95,0.5128,0.509,0.5085,-0.0083,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,coolbet,spreads,Utah Jazz,7.5,1.9,0.5263,0.491,0.4915,-0.0662,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,coolbet,totals,Over,224.0,1.91,0.5236,0.5116,0.511,-0.0239,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,coolbet,totals,Under,224.0,1.93,0.5181,0.4884,0.489,-0.0563,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,onexbet,spreads,Boston Celtics,-7.5,1.88,0.5319,0.509,0.5085,-0.0439,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,onexbet,spreads,Utah Jazz,7.5,1.98,0.5051,0.491,0.4915,-0.0269,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,onexbet,totals,Over,223.5,1.91,0.5236,0.5024,0.5023,-0.0406,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,onexbet,totals,Under,223.5,1.95,0.5128,0.4976,0.4977,-0.0295,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,nordicbet,totals,Over,224.5,1.9,0.5263,0.4955,0.4958,-0.058,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,nordicbet,totals,Under,224.5,1.86,0.5376,0.5045,0.5042,-0.0621,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,betsson,totals,Over,224.5,1.9,0.5263,0.4955,0.4958,-0.058,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,betsson,totals,Under,224.5,1.86,0.5376,0.5045,0.5042,-0.0621,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,gtbets,spreads,Boston Celtics,-7.5,1.92,0.5208,0.509,0.5085,-0.0236,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,gtbets,spreads,Utah Jazz,7.5,1.92,0.5208,0.491,0.4915,-0.0564,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,gtbets,totals,Over,224.0,1.92,0.5208,0.5116,0.511,-0.0188,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,gtbets,totals,Under,224.0,1.92,0.5208,0.4884,0.489,-0.0612,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,betonlineag,spreads,Boston Celtics,-7.5,1.91,0.5236,0.509,0.5085,-0.0287,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,betonlineag,spreads,Utah Jazz,7.5,1.91,0.5236,0.491,0.4915,-0.0613,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,betonlineag,totals,Over,224.0,1.91,0.5236,0.5116,0.511,-0.0239,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,betonlineag,totals,Under,224.0,1.91,0.5236,0.4884,0.489,-0.0661,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,marathonbet,spreads,Boston Celtics,-7.5,1.83,0.5464,0.509,0.5085,-0.0694,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,marathonbet,spreads,Utah Jazz,7.5,1.93,0.5181,0.491,0.4915,-0.0515,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,marathonbet,totals,Over,224.5,1.92,0.5208,0.4955,0.4958,-0.0481,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,marathonbet,totals,Under,224.5,1.85,0.5405,0.5045,0.5042,-0.0672,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,pinnacle,spreads,Boston Celtics,-7.5,1.91,0.5236,0.509,0.5085,-0.0287,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,pinnacle,spreads,Utah Jazz,7.5,1.98,0.5051,0.491,0.4915,-0.0269,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,pinnacle,totals,Over,224.0,1.89,0.5291,0.5116,0.511,-0.0341,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,pinnacle,totals,Under,224.0,1.98,0.5051,0.4884,0.489,-0.0319,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,leovegas_se,spreads,Boston Celtics,-7.5,1.88,0.5319,0.509,0.5085,-0.0439,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,leovegas_se,spreads,Utah Jazz,7.5,1.85,0.5405,0.491,0.4915,-0.0908,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,leovegas_se,totals,Over,223.5,1.85,0.5405,0.5024,0.5023,-0.0707,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,leovegas_se,totals,Under,223.5,1.88,0.5319,0.4976,0.4977,-0.0644,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,matchbook,spreads,Boston Celtics,-8.0,1.91,0.5236,0.4934,0.4937,-0.057,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,matchbook,spreads,Utah Jazz,8.0,1.86,0.5376,0.5066,0.5063,-0.0583,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,matchbook,totals,Over,224.5,1.86,0.5376,0.4955,0.4958,-0.0779,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,matchbook,totals,Under,224.5,1.87,0.5348,0.5045,0.5042,-0.0571,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,betanysports,spreads,Boston Celtics,-7.5,1.91,0.5236,0.509,0.5085,-0.0287,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,betanysports,spreads,Utah Jazz,7.5,1.91,0.5236,0.491,0.4915,-0.0613,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,betanysports,totals,Over,224.0,1.91,0.5236,0.5116,0.511,-0.0239,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,betanysports,totals,Under,224.0,1.91,0.5236,0.4884,0.489,-0.0661,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,mybookieag,spreads,Boston Celtics,-7.5,1.91,0.5236,0.509,0.5085,-0.0287,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,mybookieag,spreads,Utah Jazz,7.5,1.91,0.5236,0.491,0.4915,-0.0613,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,mybookieag,totals,Over,223.5,1.91,0.5236,0.5024,0.5023,-0.0406,PAS_EV
+2027-01-01T03:56:47.579611+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Boston Celtics @ Utah Jazz,mybookieag,totals,Under,223.5,1.91,0.5236,0.4976,0.4977,-0.0494,PAS_EV
